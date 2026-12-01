@@ -1,0 +1,39 @@
+{
+  "version": "0.8.3",
+  "notes": "",
+  "pub_date": "2026-12-01T20:07:07.724Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveUoxZjVVWHIyV0dBZjZuTkUyeVNXK0ltYWdURFU3ZDUrQjk2WXFLTy85RFBkZ3VQeThSd1RTYk1vTE1BQk4wK3B1UzZ3N2wrWm5jZDdRRDc1KzJpaEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUyNzc0CWZpbGU6VGNoYXQgTiBTaWduIERldi5hcHAudGFyLmd6CXZlcnNpb246MC44LjMKOE81QzE4V2JYOEZleFRwSURpbGpiRGowUE9xVm01KzYvSWFmWDk4ZElLZ25HOXRkRW5ab3hjZ3ZqTjZHbXgySnBYR25ZV2QxYjNHTFlSZjR0SHBJQnc9PQo=",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev_aarch64.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveUoxZjVVWHIyV0dBZjZuTkUyeVNXK0ltYWdURFU3ZDUrQjk2WXFLTy85RFBkZ3VQeThSd1RTYk1vTE1BQk4wK3B1UzZ3N2wrWm5jZDdRRDc1KzJpaEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUyNzc0CWZpbGU6VGNoYXQgTiBTaWduIERldi5hcHAudGFyLmd6CXZlcnNpb246MC44LjMKOE81QzE4V2JYOEZleFRwSURpbGpiRGowUE9xVm01KzYvSWFmWDk4ZElLZ25HOXRkRW5ab3hjZ3ZqTjZHbXgySnBYR25ZV2QxYjNHTFlSZjR0SHBJQnc9PQo=",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev_aarch64.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveU03cEo3NVpMWXJUbTlUNm5yTkRXWEZxVDRxaDZqOUZHc1hyMnZZcTdTVktydnMvNW9VZ3NLMWFIbllxekFZZUZUdjd2QSswY3lxU2NKMkF3Tm4xL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU0MjcwCWZpbGU6VGNoYXQgTiBTaWduIERldl8wLjguM194NjRfZW4tVVMubXNpCXZlcnNpb246MC44LjMKK04rOE1NUjNhdUIyeGhuWFJaTzJIMFFFRGJJUGE2eEtDUGIxUW5ObklFZGR3elBYZjY3cCsrQWNjeEFaeldqM09tY2t0UkRJS1BFOG9scUJabUhRRGc9PQo=",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev_0.8.3_x64_en-US.msi"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveU03cEo3NVpMWXJUbTlUNm5yTkRXWEZxVDRxaDZqOUZHc1hyMnZZcTdTVktydnMvNW9VZ3NLMWFIbllxekFZZUZUdjd2QSswY3lxU2NKMkF3Tm4xL3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU0MjcwCWZpbGU6VGNoYXQgTiBTaWduIERldl8wLjguM194NjRfZW4tVVMubXNpCXZlcnNpb246MC44LjMKK04rOE1NUjNhdUIyeGhuWFJaTzJIMFFFRGJJUGE2eEtDUGIxUW5ObklFZGR3elBYZjY3cCsrQWNjeEFaeldqM09tY2t0UkRJS1BFOG9scUJabUhRRGc9PQo=",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev_0.8.3_x64_en-US.msi"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveUl6Sms2MjJWcVgvSmIwMHczaWJhWlBtLzREQ2dOSDlNRTBlWVI4czJZdXlNVG9zcXArRkp4QzFyOUlNcFQ4b01xOFViS3d3QmFJZTFXb051U25ZVEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU0MjcwCWZpbGU6VGNoYXQgTiBTaWduIERldl8wLjguM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC44LjMKTXpwMzJDbEVXODAwUysxbzB4QmVWZUZKM1l6RVJtbHV3SDc3SGtXY3lHWnBlcTIxb3hsSFBPdTZpR3owcCthUkxzakY2RkxkWFljWE8zTGhha0s4Q2c9PQo=",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev_0.8.3_x64-setup.exe"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveVBmVG80ZUtoM2lxZUprTXkwZ3o5b21XUjJCQitEUFl1Z0YzOWE4amhvenFLZnJrT0FTSk1JOTdvNElEWFRCYTdnclEwY0ZROVpUbDRTMFFuMGhma0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NjE4CWZpbGU6VGNoYXQgTiBTaWduIERldl8wLjguM19hbWQ2NC5kZWIJdmVyc2lvbjowLjguMwpyMzh3Z2RJRDRMVEI1amlCYm8yWGk3TXhISURxTHBMN0paejlnTnZmTzkxbTFKN1gyYTdZdlozSlU1em8vK2dzWjc2WWtOY09sMDdNREg3bkNtYkVDUT09Cg==",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev_0.8.3_amd64.deb"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveVBmVG80ZUtoM2lxZUprTXkwZ3o5b21XUjJCQitEUFl1Z0YzOWE4amhvenFLZnJrT0FTSk1JOTdvNElEWFRCYTdnclEwY0ZROVpUbDRTMFFuMGhma0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NjE4CWZpbGU6VGNoYXQgTiBTaWduIERldl8wLjguM19hbWQ2NC5kZWIJdmVyc2lvbjowLjguMwpyMzh3Z2RJRDRMVEI1amlCYm8yWGk3TXhISURxTHBMN0paejlnTnZmTzkxbTFKN1gyYTdZdlozSlU1em8vK2dzWjc2WWtOY09sMDdNREg3bkNtYkVDUT09Cg==",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev_0.8.3_amd64.deb"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRY3BJQS9GK1NveUJUTWxCdUFDRC9zY0YwNTZqVGIvVmdZeVB0Z1JTK21rbTdhS0RIL2Fxd2hzSVVMN2VoREY1OTIyV0xvaFRQL2JIYnhmL2RDRFlIRDRnNU1FVnUwYmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTU1NjE4CWZpbGU6VGNoYXQgTiBTaWduIERldi0wLjguMy0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjguMwo5cmtMOGZaTnNiOVhlekZxZFQ5UVVOMTM5a25FNVNVMklDVzlkUjd2aVQ3S3hOUGtUbW1QMmRPZU56cVNnVFgySDh6b2ZQNGdKS2dEQVJjN2dnK1hEUT09Cg==",
+      "url": "https://github.com/Tchat-N-Sign/tns-desktop-download/releases/download/dev-v0.8.3/Tchat.N.Sign.Dev-0.8.3-1.x86_64.rpm"
+    }
+  }
+}
